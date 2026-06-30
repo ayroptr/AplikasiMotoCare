@@ -1,0 +1,19 @@
+# Gradle and Android build files
+.gradle/
+build/
+*/build/
+
+# Android Studio
+.idea/
+*.iml
+
+# Local machine files
+local.properties
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keep the published APK in this repository.
+!AplikasiMotoCare.apk
